@@ -2,7 +2,7 @@
 
 public class ContactDetails
 {
-    //find a way to stop the warnings on the properties (green lines)
+    //find a way to stop the warnings on the properties (green lines) by handling them
     public string Name { get; set; }
     public long PhoneNo { get; set; }
     public string Email { get; set; }

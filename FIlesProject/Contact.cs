@@ -26,4 +26,6 @@ public class Contact
     //put method to update contact
     //put method to delete contact
     //put method to view contact
+    //put a method that can add bulk contacts (add multiple contacts at once)
+    //also add a method that will create contact but the method must not be void
 }
